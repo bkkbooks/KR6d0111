@@ -1,0 +1,398 @@
+canonical_identifier: bkk:krp/KR6d0111/v1
+canonical_location: https://kanripo.org/bkk/KR6d0111/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 大薩遮尼乾子所說經
+  identifiers:
+    alt_id:
+    - T09n0272
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/T/T09/T09n0272.xml
+    old_id: T09n0272
+  edition:
+    short: bkk
+editions:
+- short: 大
+  label: 大
+  source_xml_id: wit.orig
+- short: 宋
+  label: 宋
+  source_xml_id: wit1
+- short: 元
+  label: 元
+  source_xml_id: wit3
+- short: 明
+  label: 明
+  source_xml_id: wit4
+- short: 聖
+  label: 聖
+  source_xml_id: wit5
+- short: 宮
+  label: 宮
+  source_xml_id: wit2
+- short: 磧-CB
+  label: 磧-CB
+  source_xml_id: wit7
+- short: T
+assets:
+  parts:
+  - {seq: 0, filename: KR6d0111_000.yaml, hash: 'sha256:e9ce6a26a5bbbb950cea865ad34aee3d541cb0971bf27e7fe988c1bf5be66cd2'}
+  - {seq: 1, filename: KR6d0111_001.yaml, hash: 'sha256:af7e558b59b2c792876674c679f1b3e31105435822738862d75fe317f4b96820'}
+  - {seq: 2, filename: KR6d0111_002.yaml, hash: 'sha256:7d856ee37d35e9f5c271aec19a999a428de27f3ea843de8aa7dc25e0128d1923'}
+  - {seq: 3, filename: KR6d0111_003.yaml, hash: 'sha256:c27ed973357518b56303223c6d2e307a506f745774637d5e2c205a0f4c0cd544'}
+  - {seq: 4, filename: KR6d0111_004.yaml, hash: 'sha256:5c99546bf6bb99d49d22dbce13f55f8f7d3b7b5ed0fa47c661ad864cbe0b33ae'}
+  - {seq: 5, filename: KR6d0111_005.yaml, hash: 'sha256:6459cb78867320c51443c7ba24b88a02522a00418ffa7c8603f2ea5ff214c204'}
+  - {seq: 6, filename: KR6d0111_006.yaml, hash: 'sha256:1a6e87707023a6a43db7606d37967ce7c379e391dfec8c04f71b44b704ba1220'}
+  - {seq: 7, filename: KR6d0111_007.yaml, hash: 'sha256:98d9ecb2d3f908e15242869752f8d75228dced558c3650f37a18053b8e0437f2'}
+  - {seq: 8, filename: KR6d0111_008.yaml, hash: 'sha256:9fa9e39f8014dadb12428a79100636f40c545a0e47baa3516d8f49ad9616314a'}
+  - {seq: 9, filename: KR6d0111_009.yaml, hash: 'sha256:a079d9582525c4d337f8382fa088d781a2a21f07d2dfe55ffd0c33cc47d95009'}
+  - {seq: 10, filename: KR6d0111_010.yaml, hash: 'sha256:b967ededa49668077e30ccdaa7d89845c79aeaea1948a6e0fcef37501abb63e3'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6d0111_001.markers.yaml, hash: 'sha256:c6e9c4d7d6085d080ea97a3a95d3d9e3375af80e375b705e6565b533f88dc06f'}
+  - {seq: 2, role: markers, filename: assets/KR6d0111_002.markers.yaml, hash: 'sha256:76f5cd8c4d2c5b6b151c618a3161af2c336d0743dbe064f8c6d65ab565ce3975'}
+  - {seq: 3, role: markers, filename: assets/KR6d0111_003.markers.yaml, hash: 'sha256:29afc1692cc690fc8adad3f89d16880d3e6f8ea7222d930068b033aca5771499'}
+  - {seq: 4, role: markers, filename: assets/KR6d0111_004.markers.yaml, hash: 'sha256:0f8b1eb5c649c7758799f334861639ee07689d32e3c8fcdb13e3f8045a8d524b'}
+  - {seq: 5, role: markers, filename: assets/KR6d0111_005.markers.yaml, hash: 'sha256:cc0f42f96a0c0b5b8396c0a0c553b56c07cdecd456f497ad5cfdf35ef7ada396'}
+  - {seq: 6, role: markers, filename: assets/KR6d0111_006.markers.yaml, hash: 'sha256:8d64c39f9f4069dc4fb04c7f386569f307db4467280b2137f560ab741572f3d0'}
+  - {seq: 7, role: markers, filename: assets/KR6d0111_007.markers.yaml, hash: 'sha256:435037ae123f5afc9f4c8b7ef674ba498cd2dafb8934371e5656386795e70bc8'}
+  - {seq: 8, role: markers, filename: assets/KR6d0111_008.markers.yaml, hash: 'sha256:54818c9332dd7e8ee336fba62d9f4ceacf282b4208028d006dd8e6a892d961f5'}
+  - {seq: 9, role: markers, filename: assets/KR6d0111_009.markers.yaml, hash: 'sha256:7b22224f036ad9636267d39038be802e07214796b9bd6110289f07442bb5c631'}
+  - {seq: 10, role: markers, filename: assets/KR6d0111_010.markers.yaml, hash: 'sha256:0588da2b5223a9931b9381b465e774be80649dfcb0c5ee6f9f30ac68f1649010'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6d0111_T_001-juan-start
+    span:
+    - body
+    - 0
+    - 6690
+  label: 大薩遮尼乾子所說經卷第一
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0111_T_001-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 1 序品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0111_T_001-mulu-2
+    span:
+    - body
+    - 2408
+    - 2408
+  label: 2 問疑品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0111_T_001-mulu-3
+    span:
+    - body
+    - 3658
+    - 3658
+  label: 3 一乘品
+  type: mulu
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6d0111_T_001-mulu-4
+    span:
+    - body
+    - 3658
+    - 3658
+  label: 之一
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0111_T_002-juan-start
+    span:
+    - body
+    - 0
+    - 8546
+  label: 大薩遮尼乾子所說經卷第二
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0111_T_002-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 之二
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6d0111_T_002-mulu-2
+    span:
+    - body
+    - 6522
+    - 6522
+  label: 4 詣嚴熾王品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0111_T_003-juan-start
+    span:
+    - body
+    - 0
+    - 4945
+  label: 大薩遮尼乾子所說經卷第三
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0111_T_003-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 5 王論品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6d0111_T_003-mulu-2
+    span:
+    - body
+    - 11
+    - 11
+  label: 之一
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0111_T_004-juan-start
+    span:
+    - body
+    - 0
+    - 6074
+  label: 大薩遮尼乾子所說經卷第四
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6d0111_T_004-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 之二
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6d0111_T_005-juan-start
+    span:
+    - body
+    - 0
+    - 6396
+  label: 大薩遮尼乾子所說經卷第五
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6d0111_T_005-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 之三
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6d0111_T_005-mulu-2
+    span:
+    - body
+    - 2260
+    - 2260
+  label: 6 請食品
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6d0111_T_005-mulu-3
+    span:
+    - body
+    - 3423
+    - 3423
+  label: 7 問罪過品
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6d0111_T_006-juan-start
+    span:
+    - body
+    - 0
+    - 7250
+  label: 大薩遮尼乾子所說經卷第六
+  type: juan
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6d0111_T_006-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 8 如來無過功德品
+  type: mulu
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR6d0111_T_006-mulu-2
+    span:
+    - body
+    - 11
+    - 11
+  label: 之一
+  type: mulu
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6d0111_T_007-juan-start
+    span:
+    - body
+    - 0
+    - 6022
+  label: 大薩遮尼乾子所說經卷第七
+  type: juan
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR6d0111_T_007-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 之二
+  type: mulu
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6d0111_T_008-juan-start
+    span:
+    - body
+    - 0
+    - 5737
+  label: 大薩遮尼乾子所說經卷第八
+  type: juan
+  level: 1
+- ref:
+    seq: 8
+    marker_id: KR6d0111_T_008-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 之三
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6d0111_T_009-juan-start
+    span:
+    - body
+    - 0
+    - 6347
+  label: 大薩遮尼乾子所說經卷第九
+  type: juan
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6d0111_T_009-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 之四
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6d0111_T_009-mulu-2
+    span:
+    - body
+    - 4169
+    - 4169
+  label: 9 詣如來品
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6d0111_T_009-mulu-3
+    span:
+    - body
+    - 4615
+    - 4615
+  label: 10 說法品
+  type: mulu
+  level: 1
+- ref:
+    seq: 9
+    marker_id: KR6d0111_T_009-mulu-4
+    span:
+    - body
+    - 4615
+    - 4615
+  label: 之一
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6d0111_T_010-juan-start
+    span:
+    - body
+    - 0
+    - 5997
+  label: 大薩遮尼乾子所說經卷第十
+  type: juan
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6d0111_T_010-mulu-1
+    span:
+    - body
+    - 11
+    - 11
+  label: 之二
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6d0111_T_010-mulu-2
+    span:
+    - body
+    - 786
+    - 786
+  label: 11 授記品
+  type: mulu
+  level: 1
+- ref:
+    seq: 10
+    marker_id: KR6d0111_T_010-mulu-3
+    span:
+    - body
+    - 4196
+    - 4196
+  label: 12 信功德品
+  type: mulu
+  level: 1
+hash: sha256:f2fe54ebc0dbe15b2b55146611d99c40ddadc39cba22c8d9c76afd4e4738e45d
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
